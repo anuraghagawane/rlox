@@ -1,0 +1,9 @@
+Things to remember while developing
+- first write the scrappy implementation
+- write tests for the implementation
+- once working fine do proper error handling
+
+TODOS:
+- check to write testable code
+- check how can we handle lexical and parsing error
+
